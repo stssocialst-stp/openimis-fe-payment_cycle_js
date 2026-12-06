@@ -93,6 +93,9 @@ function PaymentCycleSearcher({
 
   return (
     <Searcher
+            quickSearch={{ filterKey: "code", placeholder: "Pesquisar por código..." }}
+            persistFilters
+            searcherKey="payment_cycle_cycles"
       module="paymentCycle"
       FilterPane={paymentCycleFilter}
       fetch={fetch}
